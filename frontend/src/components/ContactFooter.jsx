@@ -62,7 +62,7 @@ const ContactSection = () => {
               className="text-[#525252] text-base md:text-lg leading-relaxed mb-8"
               style={{ fontFamily: "'Inter', sans-serif" }}
             >
-              Have a project in mind? I'd love to hear about it. Whether you need blog posts, market research reports, or a complete content strategy \u2014 let's talk.
+              Have a project in mind? I'd love to hear about it. Whether you need blog posts, market research reports, or a complete content strategy — let's talk.
             </p>
             <div className="flex flex-col gap-4">
               <a
