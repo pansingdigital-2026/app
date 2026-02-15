@@ -54,22 +54,22 @@ const PublishedWorkSection = () => {
         </div>
 
         {/* Articles Grid */}
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {filteredWorks.map((work) => (
             <article
               key={work.id}
-              className="group bg-[#f4f4f4] border border-transparent p-7 md:p-8 hover:border-[#0f62fe]/20 hover:shadow-lg transition-shadow duration-300 flex flex-col justify-between"
+              className="group bg-[#f4f4f4] border border-transparent p-5 md:p-6 hover:border-[#0f62fe]/20 hover:shadow-lg transition-shadow duration-300 flex flex-col justify-between"
             >
               <div>
-                <div className="flex items-center justify-between mb-6">
+                <div className="flex items-center justify-between mb-4">
                   <span
-                    className="text-[#0f62fe] text-xs uppercase tracking-[0.15em] font-semibold px-3 py-1.5 bg-[#0f62fe]/8 rounded-full"
+                    className="text-[#0f62fe] text-[10px] uppercase tracking-[0.15em] font-semibold px-2.5 py-1 bg-[#0f62fe]/8 rounded-full"
                     style={{ fontFamily: "'Inter', sans-serif" }}
                   >
                     {work.category}
                   </span>
                   <span
-                    className="text-[#8d8d8d] text-xs font-medium"
+                    className="text-[#8d8d8d] text-[10px] font-medium"
                     style={{ fontFamily: "'Inter', sans-serif" }}
                   >
                     {work.date}
@@ -77,21 +77,21 @@ const PublishedWorkSection = () => {
                 </div>
 
                 <h3
-                  className="text-[#161616] font-bold text-xl md:text-2xl mb-3 leading-tight group-hover:text-[#0f62fe] transition-colors duration-300"
+                  className="text-[#161616] font-bold text-base mb-2 leading-snug group-hover:text-[#0f62fe] transition-colors duration-300"
                   style={{ fontFamily: "'Lato', sans-serif" }}
                 >
                   {work.title}
                 </h3>
 
                 <p
-                  className="text-[#0f62fe] text-sm font-semibold mb-4"
+                  className="text-[#0f62fe] text-xs font-semibold mb-3"
                   style={{ fontFamily: "'Inter', sans-serif" }}
                 >
                   {work.platform}
                 </p>
 
                 <p
-                  className="text-[#525252] text-sm leading-relaxed mb-6"
+                  className="text-[#525252] text-xs leading-relaxed mb-5 line-clamp-3"
                   style={{ fontFamily: "'Inter', sans-serif" }}
                 >
                   {work.excerpt}
@@ -100,12 +100,12 @@ const PublishedWorkSection = () => {
 
               <a
                 href={work.url}
-                className="inline-flex items-center gap-2 text-[#161616] text-sm font-semibold hover:text-[#0f62fe] transition-colors duration-300 group/link"
+                className="inline-flex items-center gap-1.5 text-[#161616] text-xs font-semibold hover:text-[#0f62fe] transition-colors duration-300 group/link"
                 style={{ fontFamily: "'Inter', sans-serif" }}
               >
                 Read Article
                 <ArrowUpRight
-                  size={16}
+                  size={14}
                   className="group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform duration-300"
                 />
               </a>
