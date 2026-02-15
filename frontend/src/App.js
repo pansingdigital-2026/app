@@ -8,7 +8,7 @@ import { Toaster } from "./components/ui/toaster";
 
 function App() {
   return (
-    <div className="bg-[#1a1c1b] min-h-screen">
+    <div className="bg-white min-h-screen">
       <Header />
       <main>
         <HeroAbout />
