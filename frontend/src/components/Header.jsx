@@ -44,7 +44,7 @@ const Header = () => {
             e.preventDefault();
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
-          className="text-[#161616] font-bold text-xl tracking-tight"
+          className="text-[#161616] font-bold text-2xl tracking-tight"
           style={{ fontFamily: "'Lato', sans-serif" }}
         >
           Pankaj Singh
