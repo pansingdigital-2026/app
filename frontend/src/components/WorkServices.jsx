@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, FileText, FileCode, PenTool, BarChart3, Feather, CheckCircle } from 'lucide-react';
+import { ArrowUpRight, FileText, FileCode, PenTool, BarChart3, Feather, TrendingUp } from 'lucide-react';
 import { publishedWorks, services, categories } from '../data/mock';
 
 const iconMap = {
@@ -8,7 +8,7 @@ const iconMap = {
   PenTool,
   BarChart3,
   Feather,
-  CheckCircle,
+  TrendingUp,
 };
 
 const PublishedWorkSection = () => {
@@ -20,19 +20,19 @@ const PublishedWorkSection = () => {
       : publishedWorks.filter((work) => work.category === activeCategory);
 
   return (
-    <section id="work" className="scroll-mt-24 bg-[#1a1c1b] py-24 md:py-32 border-t border-[#3f4816]/30">
+    <section id="work" className="scroll-mt-20 bg-white py-24 md:py-32">
       <div className="max-w-[87.5rem] mx-auto px-6 md:px-10">
         <p
-          className="text-[#d9fb06] text-sm uppercase tracking-[0.2em] mb-4 font-medium"
+          className="text-[#0f62fe] text-sm uppercase tracking-[0.2em] mb-4 font-semibold"
           style={{ fontFamily: "'Inter', sans-serif" }}
         >
           Published Work
         </p>
         <h2
-          className="text-[#dfddd6] font-bold text-3xl md:text-4xl leading-tight mb-12 uppercase"
-          style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+          className="text-[#161616] font-black text-3xl md:text-4xl leading-tight mb-12"
+          style={{ fontFamily: "'Lato', sans-serif" }}
         >
-          Featured <span className="text-[#d9fb06]">Articles</span>
+          Featured <span className="text-[#0f62fe]">Articles</span>
         </h2>
 
         {/* Category Filter */}
@@ -41,10 +41,10 @@ const PublishedWorkSection = () => {
             <button
               key={cat}
               onClick={() => setActiveCategory(cat)}
-              className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors duration-300 ${
+              className={`px-5 py-2.5 rounded-full text-sm font-medium transition-colors duration-300 ${
                 activeCategory === cat
-                  ? 'bg-[#d9fb06] text-[#1a1c1b]'
-                  : 'border border-[#3f4816] text-[#888680] hover:border-[#d9fb06]/50 hover:text-[#dfddd6]'
+                  ? 'bg-[#0f62fe] text-white'
+                  : 'border border-[#e0e0e0] text-[#525252] hover:border-[#0f62fe]/50 hover:text-[#0f62fe]'
               }`}
               style={{ fontFamily: "'Inter', sans-serif" }}
             >
@@ -58,18 +58,18 @@ const PublishedWorkSection = () => {
           {filteredWorks.map((work) => (
             <article
               key={work.id}
-              className="group border border-[#3f4816]/50 p-7 md:p-8 hover:border-[#d9fb06]/30 hover:bg-[#302f2c]/20 transition-colors duration-300 flex flex-col justify-between"
+              className="group bg-[#f4f4f4] border border-transparent p-7 md:p-8 hover:border-[#0f62fe]/20 hover:shadow-lg transition-shadow duration-300 flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between mb-6">
                   <span
-                    className="text-[#d9fb06] text-xs uppercase tracking-[0.15em] font-medium px-3 py-1.5 bg-[#d9fb06]/10 rounded-full"
+                    className="text-[#0f62fe] text-xs uppercase tracking-[0.15em] font-semibold px-3 py-1.5 bg-[#0f62fe]/8 rounded-full"
                     style={{ fontFamily: "'Inter', sans-serif" }}
                   >
                     {work.category}
                   </span>
                   <span
-                    className="text-[#888680] text-xs font-medium"
+                    className="text-[#8d8d8d] text-xs font-medium"
                     style={{ fontFamily: "'Inter', sans-serif" }}
                   >
                     {work.date}
@@ -77,21 +77,21 @@ const PublishedWorkSection = () => {
                 </div>
 
                 <h3
-                  className="text-[#dfddd6] font-bold text-xl md:text-2xl mb-3 leading-tight group-hover:text-[#d9fb06] transition-colors duration-300"
-                  style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+                  className="text-[#161616] font-bold text-xl md:text-2xl mb-3 leading-tight group-hover:text-[#0f62fe] transition-colors duration-300"
+                  style={{ fontFamily: "'Lato', sans-serif" }}
                 >
                   {work.title}
                 </h3>
 
                 <p
-                  className="text-[#d9fb06]/70 text-sm font-medium mb-4 uppercase tracking-wide"
+                  className="text-[#0f62fe] text-sm font-semibold mb-4"
                   style={{ fontFamily: "'Inter', sans-serif" }}
                 >
                   {work.platform}
                 </p>
 
                 <p
-                  className="text-[#888680] text-sm leading-relaxed mb-6"
+                  className="text-[#525252] text-sm leading-relaxed mb-6"
                   style={{ fontFamily: "'Inter', sans-serif" }}
                 >
                   {work.excerpt}
@@ -100,7 +100,7 @@ const PublishedWorkSection = () => {
 
               <a
                 href={work.url}
-                className="inline-flex items-center gap-2 text-[#dfddd6] text-sm font-medium uppercase tracking-wide hover:text-[#d9fb06] transition-colors duration-300 group/link"
+                className="inline-flex items-center gap-2 text-[#161616] text-sm font-semibold hover:text-[#0f62fe] transition-colors duration-300 group/link"
                 style={{ fontFamily: "'Inter', sans-serif" }}
               >
                 Read Article
@@ -115,7 +115,7 @@ const PublishedWorkSection = () => {
 
         {filteredWorks.length === 0 && (
           <p
-            className="text-[#888680] text-center py-16 text-lg"
+            className="text-[#8d8d8d] text-center py-16 text-lg"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
             No articles found in this category.
@@ -128,19 +128,19 @@ const PublishedWorkSection = () => {
 
 const ServicesSection = () => {
   return (
-    <section id="services" className="scroll-mt-24 bg-[#1a1c1b] py-24 md:py-32 border-t border-[#3f4816]/30">
+    <section id="services" className="scroll-mt-20 bg-[#f4f4f4] py-24 md:py-32">
       <div className="max-w-[87.5rem] mx-auto px-6 md:px-10">
         <p
-          className="text-[#d9fb06] text-sm uppercase tracking-[0.2em] mb-4 font-medium"
+          className="text-[#0f62fe] text-sm uppercase tracking-[0.2em] mb-4 font-semibold"
           style={{ fontFamily: "'Inter', sans-serif" }}
         >
           Services
         </p>
         <h2
-          className="text-[#dfddd6] font-bold text-3xl md:text-4xl leading-tight mb-12 uppercase"
-          style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+          className="text-[#161616] font-black text-3xl md:text-4xl leading-tight mb-12"
+          style={{ fontFamily: "'Lato', sans-serif" }}
         >
-          What I <span className="text-[#d9fb06]">Offer</span>
+          What I <span className="text-[#0f62fe]">Offer</span>
         </h2>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -149,19 +149,19 @@ const ServicesSection = () => {
             return (
               <div
                 key={service.id}
-                className="border border-[#3f4816]/50 p-7 md:p-8 group hover:border-[#d9fb06]/30 hover:bg-[#302f2c]/20 transition-colors duration-300"
+                className="bg-white border border-[#e0e0e0] p-7 md:p-8 group hover:border-[#0f62fe]/30 hover:shadow-lg transition-shadow duration-300"
               >
-                <div className="w-12 h-12 rounded-full bg-[#d9fb06]/10 flex items-center justify-center mb-6 group-hover:bg-[#d9fb06]/20 transition-colors duration-300">
-                  {IconComponent && <IconComponent size={22} className="text-[#d9fb06]" />}
+                <div className="w-12 h-12 rounded-full bg-[#0f62fe]/8 flex items-center justify-center mb-6 group-hover:bg-[#0f62fe]/15 transition-colors duration-300">
+                  {IconComponent && <IconComponent size={22} className="text-[#0f62fe]" />}
                 </div>
                 <h3
-                  className="text-[#dfddd6] font-bold text-lg mb-3"
-                  style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+                  className="text-[#161616] font-bold text-lg mb-3"
+                  style={{ fontFamily: "'Lato', sans-serif" }}
                 >
                   {service.title}
                 </h3>
                 <p
-                  className="text-[#888680] text-sm leading-relaxed"
+                  className="text-[#525252] text-sm leading-relaxed"
                   style={{ fontFamily: "'Inter', sans-serif" }}
                 >
                   {service.description}

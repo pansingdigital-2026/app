@@ -1,8 +1,8 @@
 export const personalInfo = {
   name: "Pankaj Singh",
   title: "Freelance Content Writer",
-  tagline: "Transforming complex ideas into compelling stories for the world's leading publications.",
-  bio: "With over 5 years of experience in professional content writing, I help brands, startups, and publications communicate complex ideas through clear, engaging, and research-driven content. My work has been featured across leading industry platforms, covering everything from AI breakthroughs to global market trends and industrial innovations.",
+  tagline: "Transforming complex market data and industry insights into compelling stories for the world's leading publications.",
+  bio: "With over 5 years of experience in professional content writing \u2014 including a pivotal role at a leading market research firm \u2014 I help brands, publications, and enterprises communicate complex insights through clear, engaging, and data-driven content. My background in market research gives me a unique ability to analyze industry trends and translate data into compelling narratives across technology, healthcare, finance, industrial sectors, and global markets.",
   email: "hello@pankajsingh.com",
   location: "New Delhi, India",
   stats: [
@@ -61,10 +61,10 @@ export const publishedWorks = [
   },
   {
     id: 6,
-    title: "Mental Health in the Workplace: A Corporate Imperative",
-    platform: "HR Health Insights",
-    category: "Health",
-    excerpt: "How forward-thinking companies are prioritizing employee mental health and the ROI of wellness programs.",
+    title: "Market Research Trends: How Data is Shaping Brand Strategy",
+    platform: "MarketPulse Insights",
+    category: "Global Markets",
+    excerpt: "How modern market research methodologies are helping brands make data-driven decisions in an increasingly competitive landscape.",
     url: "#",
     date: "Oct 2024"
   },
@@ -121,9 +121,9 @@ export const services = [
   },
   {
     id: 6,
-    title: "Editing & Proofreading",
-    description: "Meticulous editing for clarity, grammar, tone, and style consistency across all your content formats.",
-    icon: "CheckCircle"
+    title: "Market Research Content",
+    description: "Data-driven reports, industry analysis, and market intelligence content that turns research into actionable narratives.",
+    icon: "TrendingUp"
   }
 ];
 
